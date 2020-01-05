@@ -1,0 +1,1 @@
+Please add the following code inside the `<head></head>` tags of your website.
