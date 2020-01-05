@@ -1,2 +1,1 @@
-- [Website](https://authpack.io)
-- [Dashboard](https://v1.authpack.io)
+Visit the Authpack [website](https://authpack.io) or [Dashboard](https://v1.authpack.io).
