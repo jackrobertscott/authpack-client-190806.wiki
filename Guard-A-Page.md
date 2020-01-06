@@ -29,6 +29,6 @@ Some website may want to prevent logged in users from viewing a web page. For ex
 The above route guard has 2 new attributes i.e. `data-property` and `data-validate` which allow you to create more complex route guards. The properties mean the following:
 
 1. `data-property`: the Authpack state property you wish to test i.e. `user` or `team`.
-2. `data-validate`: the operation used to test the property i.e. `missing` and `present`.
+2. `data-validate`: the operation used to test the property i.e. `missing` or `present`.
 
 In this case, the route guard is testing the `user` property is `missing` and will redirect the user if this is *not* the case. This means all when the user does exist, they will be redirected to the `/app.html` page.
