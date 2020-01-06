@@ -2,4 +2,6 @@
 
 [Authpack](https://authpack.io) is a complete user login system for your web project. By installing a few lines of code in your web pages, you will be able to prevent unauthenticated users from accessing certain pages and features inside your website.
 
-<div style="position: relative; padding-bottom: 56.25%; height: 0;"><iframe src="https://www.loom.com/embed/e76995ff3a394ed797fe8e72e0fa783c" frameborder="0" webkitallowfullscreen mozallowfullscreen allowfullscreen style="position: absolute; top: 0; left: 0; width: 100%; height: 100%;"></iframe></div>
+## Overview
+
+Authpack is designed to work with all web projects and can be installed by anyone in a minutes. This includes websites built on [Webflow](https://webflow.com/), [Squarespace](https://www.squarespace.com/), [Carrd](https://carrd.co/), [Wix](https://www.wix.com/) and much more. For more complex solutions; Authpack has a JavaScript SDK which works with libraries such as [React](https://reactjs.org/) and [Vue](https://vuejs.org/).
