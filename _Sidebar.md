@@ -1,5 +1,5 @@
 [Home](https://github.com/jackrobertscott/authpack-client/wiki)
 
-[Login A User](https://github.com/jackrobertscott/authpack-client/wiki/Login-A-User)
+[Login a User](https://github.com/jackrobertscott/authpack-client/wiki/Login-a-User)
 
-[Guard A Page](https://github.com/jackrobertscott/authpack-client/wiki/Guard-A-Page)
+[Guard a Page](https://github.com/jackrobertscott/authpack-client/wiki/Guard-a-Page)
