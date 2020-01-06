@@ -2,7 +2,7 @@ You can login users on your website with Authpack. Once a user has logged in, th
 
 ## 1. Install
 
-Please add the following code inside the <head></head> tags of your website.
+Please add the following code inside the `<head></head>` tags of your website.
 
 ```html
 <script
@@ -11,7 +11,7 @@ Please add the following code inside the <head></head> tags of your website.
 ></script>
 ```
 
-Make sure you replace the CLIENT_KEY text with your client key which can be found in the settings section of the Authpack dashboard. The client key will help Authpack recognise your website.
+Make sure you replace the `CLIENT_KEY` text with your client key which can be found in the settings section of the Authpack [dashboard](https://v1.authpack.io/). The client key will help Authpack recognise your website.
 
 ## 2. Login Button
 
