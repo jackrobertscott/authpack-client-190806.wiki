@@ -1,8 +1,17 @@
 You can login users on your website with Authpack. Once a user has logged in, their account will appear in the Authpack [dashboard](https://v1.authpack.io/). The dashboard gives you full control over editing the user's information, changing the user's password, updating the user's email, and more.
 
-## 1. Setup
+## 1. Install
 
-Ensure that you have correctly installed the Authpack `<script></script>` tag on your website. For more information, please view the setup page in these docs.
+Please add the following code inside the <head></head> tags of your website.
+
+```html
+<script
+  src="https://scripts.v1.authpack.io/index.js"
+  data-key="CLIENT_KEY"
+></script>
+```
+
+Make sure you replace the CLIENT_KEY text with your client key which can be found in the settings section of the Authpack dashboard. The client key will help Authpack recognise your website.
 
 ## 2. Login Button
 
