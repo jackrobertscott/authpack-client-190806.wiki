@@ -20,7 +20,7 @@ You can make any element on your website a login button. To do this, simply add 
 Here is an example button:
 
 ```html
-<button data-authpack="plugin">Login</button>
+<button data-authpack="open">Login</button>
 ```
 
 Once the user has logged in, you can display their user details, provide them access to certain web pages, and more.
