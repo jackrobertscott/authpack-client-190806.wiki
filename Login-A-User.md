@@ -22,3 +22,5 @@ Here is an example button:
 ```html
 <button data-authpack="plugin">Login</button>
 ```
+
+Once the user has logged in, you can display their user details, provide them access to certain web pages, and more.
